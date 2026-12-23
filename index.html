@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I.Medha, UX/UI designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body><canvas id="bg"></canvas>
+<nav class="glass"><a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/></svg><span>Home</span></a><a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Work</span></a><a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 110 8 4 4 0 010-8zM4 20c1-6 15-6 16 0"/></svg><span>About</span></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Contact</span></a></nav>
+<main id="top">
+<section class="hero">
+<div><div class="fr"><span class="tag"># Hero</span><h1>I’m Medha.<br>I turn “where do I tap?”<br>into <em>“oh, easy.”</em></h1><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="dim" id="dim"></span></div>
+<p>UX design student at MIT-WPU. I find where people get stuck, then design the way through.</p><div class="range">One designer, many styles. Try one:<br></div><a class="btn" href="#work">Open my work</a><a href="#about">Meet me</a></div>
+<div class="card glass" id="tilt"><div class="photo"><img src="assets/me.jpg" alt="Portrait of Medha"></div></div></section>
+<section id="work"><h2>My work</h2><p>Seven case studies, from first question to final screen.</p><div class="folders" id="folders"></div></section>
+<section id="about"><h2>A bit about me</h2>
+<div class="app glass"><div class="layers"><small>Layers</small>
+<button data-t="Who I am|I’m drawn to the space between how things work and how they make people feel.">▢ Who I am</button>
+<button data-t="How I design|I notice everyday friction, ask better questions and keep removing until the screen feels calm.">✎ How I design</button>
+<button data-t="My range|I like exploring different styles, from playful and colourful to warm, bold or quiet. The user and the brand decide the look.">◐ My range</button>
+<button data-t="Right now|Studying UX Design at MIT-WPU, Pune, and exploring AI-driven design workflows.">● Right now</button>
+<button data-t="Education|B.Des. in User Experience Design, MIT World Peace University, Pune. 2025 to 2029. CGPA 9.32.">▤ Education</button>
+<button data-t="Beyond screens|My artwork was published in the Times of India Student Edition, and I earned First Class in a portrait painting course.">✿ Beyond screens</button>
+<button data-t="Experience and training|Discipline Committee volunteer at Design XPO 2026. Figma Essentials on Udemy and Zepto Trilogy certification.">★ Experience</button></div>
+<div class="board"><div class="sel"><h3 id="at"></h3><p id="ap"></p></div></div>
+<div class="props"><small>Toolkit</small><span>Figma</span><span>Canva</span><span>Photoshop, beginner</span><span>Wireframing</span><span>Prototyping</span><span>User research</span></div></div></section>
+<section><h2>My process</h2><p>A clickable prototype. Pick a frame.</p><div class="flow">
+<button data-p="Listen, observe and find what people actually need."><i class="f1"><u></u><u></u><u></u><u></u></i>Understand</button>
+<button data-p="Question assumptions and sketch several directions."><i class="f2"><u></u><u></u><u></u></i>Explore</button>
+<button data-p="Turn ideas into flows, wireframes and interfaces."><i class="f3"><u></u><u></u><u></u></i>Shape</button>
+<button data-p="Test, learn and simplify."><i class="f4"><u></u><u></u><u></u></i>Refine</button></div><p class="say glass" id="say"></p></section>
+<section id="contact"><div class="talk"><div><h2>Let’s talk</h2><p>I’m open to internships and collaborations.</p><a href="https://www.linkedin.com/in/medha-i-34518b376/" target="_blank" rel="noopener">LinkedIn</a> &nbsp; <a href="assets/cv.pdf" target="_blank">CV</a></div>
+<div class="comment glass"><p><b class="av">✦</b> <b>Me</b><br>Liked what you saw? Leave me a comment.</p><textarea id="msg" rows="3" aria-label="Your message" placeholder="Reply…"></textarea><button class="btn" id="send">Send by email</button></div></div></section>
+</main>
+<div id="cur" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2l7 18 2.6-7.6L19 10z" fill="#6a55e0" stroke="#fff" stroke-width="1.5"/></svg><span>You</span></div>
+<div id="case" hidden></div>
+<script src="data.js"></script><script src="script.js"></script></body></html>
